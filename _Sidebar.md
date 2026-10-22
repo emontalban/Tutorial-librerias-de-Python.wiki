@@ -3,7 +3,7 @@
 
 - 📘 [Preparación del proyecto](Preparacion-del-proyecto)
 - 👤 [Carga del archivo CSV](Carga-del-archivo-CSV)
-- 💻 [Crear repositorio Local](Repositorio-local)
+- 💻 [Exploración de los datos](Exploracion-de-los-datos)
 - ☁️ [Crear repositorio Remoto](Repositorio-remoto)
 - 📤 [Push y Pull](Comandos-Push-y-Pull)
 - 📁 [Carpeta oculta .git](directorio-git)
