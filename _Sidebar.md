@@ -1,8 +1,8 @@
 [📚 Git](Home)
 ----
 
-- 📘 [Introducción](Introduccion)
-- 👤 [Usuarios en Git (identidad)](Usuarios-configuración-de-identidad)
+- 📘 [Preparación del proyecto](Preparacion-del-proyecto)
+- 👤 [Carga del archivo CSV](Carga-del-archivo-CSV)
 - 💻 [Crear repositorio Local](Repositorio-local)
 - ☁️ [Crear repositorio Remoto](Repositorio-remoto)
 - 📤 [Push y Pull](Comandos-Push-y-Pull)
