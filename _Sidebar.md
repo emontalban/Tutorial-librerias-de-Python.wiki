@@ -5,13 +5,13 @@
 ## Pandas
 
 - [🛠️ Preparación del proyecto](🛠️-Preparacion-del-proyecto)
-- [📂 Carga del CSV](📂-Carga-del-archivo-CSV.md)
-- [🔎 Exploración](🔎-Exploracion-de-los-datos.md)
-- [🧹 Limpieza](🧹-limpieza_de_Datos.md)
-- [🔍 Selección y filtrado](🔍-Seleccion-y-filtrado.md)
-- [🧮 Columnas calculadas](🧮-Creacion-de-columnas.md)
-- [📊 Análisis](📊-Analisis-de-las-ventas.md)
-- [💾 Exportación](💾-Exportacion-de-resultados.md)
+- [📂 Carga del CSV](📂-Carga-del-archivo-CSV)
+- [🔎 Exploración](🔎-Exploracion-de-los-datos)
+- [🧹 Limpieza](🧹-limpieza_de_Datos)
+- [🔍 Selección y filtrado](🔍-Seleccion-y-filtrado)
+- [🧮 Columnas calculadas](🧮-Creacion-de-columnas)
+- [📊 Análisis](📊-Analisis-de-las-ventas)
+- [💾 Exportación](💾-Exportacion-de-resultados)
 
 
 
