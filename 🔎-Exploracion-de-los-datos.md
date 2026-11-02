@@ -1,5 +1,5 @@
 
-![Exploración de los datos: Conocer la tabla antes de analizarla](assets/images/Exploracion-de-los-datos.svg)
+![Exploración de los datos: Conocer la tabla antes de analizarla](assets/images/Exploracion-de-los-datos.png)
 
 Antes de modificar una tabla, necesitamos conocer su estructura: cuántas filas tiene, qué columnas contiene y qué tipos de datos utiliza.
 
@@ -90,7 +90,7 @@ Las columnas de texto pueden aparecer como `str`, `string` u `object`, según la
 
 Aunque `fecha` tenga valores como `2026-10-01`, `read_csv()` no la convierte automáticamente a un tipo de fecha con el código que hemos utilizado. Lo haremos en la limpieza.
 
-![Ilustración decorativa de tablas y datos](assets/images/Exploracion-de-los-datos-panda.png)
+
 
 ## 5. Consultar un resumen general: info()
 

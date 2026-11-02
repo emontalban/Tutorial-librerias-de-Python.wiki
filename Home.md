@@ -1,6 +1,7 @@
 # 🏠 Tutorial de Pandas, Matplotlib, Seaborn y Streamlit
 
-![Python para explorar datos: Del archivo a tu primera aplicación](assets/images/Home.svg)
+![Python para explorar datos: Del archivo a tu primera aplicación](assets/images/Home-panda.png)
+
 ---
 
 Esta wiki es un libro de introducción al análisis y la visualización de datos con Python. Sus capítulos explican los conceptos paso a paso, acompañados de ejemplos de código, resultados comentados y ejercicios con solución.
@@ -36,11 +37,7 @@ Los capítulos siguen un orden progresivo. Lee primero las bases de Pandas y des
 10. [📑 Gráficos con Seaborn](📑-Graficos-con-Seaborn).
 11. [🖥️ Primera aplicación con Streamlit](🖥️-Primera-app-con-Streamlit).
 
----
 
-![Python para explorar datos: Del archivo a tu primera aplicación](assets/images/Home-panda.png)
-
---- 
 
 ## Antes de empezar: vocabulario mínimo
 

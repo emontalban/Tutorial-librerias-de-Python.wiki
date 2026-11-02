@@ -1,4 +1,6 @@
-![Preparación del proyecto: Un espacio para aprender y experimentar](assets/images/Preparacion-del-proyecto.svg)
+![Preparación del proyecto: Un espacio para aprender y experimentar](assets/images/Preparacion-del-proyecto.png)
+
+---
 
 
 Antes de trabajar con los datos, vamos a preparar una carpeta e instalar Pandas.
@@ -40,11 +42,7 @@ Cuando esté activado, aparecerá `(venv)` al principio de la línea de la termi
 Debes activarlo cada vez que abras una nueva terminal para trabajar en el proyecto.
 
 
----
 
-![Ilustración decorativa de tablas y datos](assets/images/Preparacion-del-proyecto-panda.png)
-
----
 
 ## 4. Instalar Pandas
 

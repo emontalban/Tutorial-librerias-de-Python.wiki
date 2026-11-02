@@ -1,4 +1,4 @@
-![Ilustración decorativa de tablas y datos](assets/images/Carga-del-archivo-CSV-panda.svg)
+![Ilustración decorativa de tablas y datos](assets/images/Carga-del-archivo-CSV-panda.png)
 
 ---
 
@@ -135,11 +135,7 @@ Primero `head(10)` selecciona diez filas y después `to_string()` las convierte 
 
 Para ver estos resultados en la terminal, colocamos cada expresión dentro de `print()`.
 
----
 
-![Ilustración decorativa de tablas y datos](assets/images/Carga-del-archivo-CSV-panda.png)
-
----
 
 ## 8. Código completo
 
@@ -187,12 +183,6 @@ Son el **índice** que Pandas ha asignado a las filas. En este caso empieza en c
 
 Al utilizar `tail()`, verás los índices de las últimas filas: no vuelven a empezar en cero.
 
-## Practica
-
-1. Muestra las primeras ocho filas.
-2. Muestra las últimas cuatro filas.
-3. Muestra toda la tabla sin el índice.
-4. Muestra las primeras diez filas sin el índice.
 
 ---
 
