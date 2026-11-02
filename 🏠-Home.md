@@ -2,6 +2,8 @@
 
 ![Python para explorar datos: Del archivo a tu primera aplicación](assets/images/Home.svg)
 
+---
+
 Esta wiki es un libro de introducción al análisis y la visualización de datos con Python. Sus capítulos explican los conceptos paso a paso, acompañados de ejemplos de código, resultados comentados y ejercicios con solución.
 
 El recorrido comienza con Pandas para comprender y transformar tablas, continúa con Matplotlib y Seaborn para representar los datos y termina con una introducción a las aplicaciones interactivas con Streamlit.
