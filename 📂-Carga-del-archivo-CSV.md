@@ -1,4 +1,6 @@
-# Carga del archivo CSV 📂
+![Ilustración decorativa de tablas y datos](assets/images/Carga-del-archivo-CSV-panda.svg)
+
+---
 
 Vamos a leer el archivo de ventas con Pandas y aprender distintas formas de mostrar sus registros.
 
@@ -132,6 +134,12 @@ Primero `head(10)` selecciona diez filas y después `to_string()` las convierte 
 | `df.to_string(index=False)` | La tabla completa como texto, sin mostrar el índice. |
 
 Para ver estos resultados en la terminal, colocamos cada expresión dentro de `print()`.
+
+---
+
+![Ilustración decorativa de tablas y datos](assets/images/Carga-del-archivo-CSV-panda.png)
+
+---
 
 ## 8. Código completo
 
