@@ -4,7 +4,7 @@
 
 ## Pandas
 
-- [🛠️ Preparación del proyecto](🛠️-Preparacion-del-proyecto.md)
+- [🛠️ Preparación del proyecto](🛠️-Preparacion-del-proyecto)
 - [📂 Carga del CSV](📂-Carga-del-archivo-CSV.md)
 - [🔎 Exploración](🔎-Exploracion-de-los-datos.md)
 - [🧹 Limpieza](🧹-limpieza_de_Datos.md)
