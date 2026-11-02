@@ -1,4 +1,3 @@
-# Exploración de los datos 🔎
 
 ![Exploración de los datos: Conocer la tabla antes de analizarla](assets/images/Exploracion-de-los-datos.svg)
 
@@ -90,6 +89,8 @@ En nuestro archivo encontraremos:
 Las columnas de texto pueden aparecer como `str`, `string` u `object`, según la versión y la configuración de Pandas. `object` también puede contener otros tipos de valores.
 
 Aunque `fecha` tenga valores como `2026-10-01`, `read_csv()` no la convierte automáticamente a un tipo de fecha con el código que hemos utilizado. Lo haremos en la limpieza.
+
+![Ilustración decorativa de tablas y datos](assets/images/Exploracion-de-los-datos-panda.png)
 
 ## 5. Consultar un resumen general: info()
 
