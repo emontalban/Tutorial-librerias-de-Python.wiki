@@ -1,4 +1,7 @@
-[📚 Git](Home)
+# Tutorial de Python
+
+- [Inicio](Home)
+
 ----
 
 - 📘 [Preparación del proyecto](Preparacion-del-proyecto)

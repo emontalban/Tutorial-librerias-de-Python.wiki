@@ -1,8 +1,14 @@
 # Preparación del proyecto 🛠️
 
+![Preparación del proyecto: Un espacio para aprender y experimentar](assets/images/Preparacion-del-proyecto.svg)
+
 Antes de trabajar con los datos, vamos a preparar una carpeta e instalar Pandas.
 
+El proyecto utiliza Pandas, Matplotlib, Seaborn y Streamlit. Cada capítulo explica la instalación de las herramientas que utiliza.
+
 Necesitas tener Python instalado. Utilizaremos la terminal de PowerShell de Visual Studio Code.
+
+Comprueba la instalación con `python --version` en la terminal. La terminal recibe comandos; el editor es donde escribimos el contenido de los archivos `.py`. No copies los comandos de PowerShell dentro de un archivo Python.
 
 ## 1. Crear la carpeta del proyecto
 
@@ -64,6 +70,8 @@ python -m pip install -r requirements.txt
 
 Guarda `ventas_supermercado.csv` en la carpeta del proyecto.
 
+El CSV se incluye en el repositorio principal asociado a esta wiki, junto con el código del proyecto: cópialo sin cambiar sus encabezados. No basta con crear un archivo vacío con ese nombre.
+
 Después, crea un archivo llamado `analisis.py`, donde escribiremos nuestro código.
 
 | Archivo o carpeta | Para qué sirve |
@@ -84,6 +92,8 @@ print("Pandas está instalado correctamente")
 ```
 
 `import pandas as pd` carga la librería y permite utilizar el nombre corto `pd` para acceder a sus funciones.
+
+`print()` es una función de Python que muestra un valor en la terminal. Aquí recibe un texto entre comillas. El nombre de una librería distingue mayúsculas y minúsculas: escribimos `pandas` al importarla.
 
 Guarda el archivo y ejecútalo desde la terminal:
 
