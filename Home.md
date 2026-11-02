@@ -24,17 +24,17 @@ El recorrido comienza con Pandas para comprender y transformar tablas, continúa
 
 Los capítulos siguen un orden progresivo. Lee primero las bases de Pandas y después continúa con la visualización y las aplicaciones interactivas.
 
-1. [🛠️ Preparación del proyecto](🛠️-Preparacion-del-proyecto.md).
-2. [📂 Carga del archivo CSV](📂-Carga-del-archivo-CSV.md).
-3. [🔎 Exploración de los datos](🔎-Exploracion-de-los-datos.md).
-4. [🧹 Limpieza de los datos](🧹-limpieza_de_Datos.md).
-5. [🔍 Selección y filtrado](🔍-Seleccion-y-filtrado.md).
-6. [🧮 Creación de columnas](🧮-Creacion-de-columnas.md).
-7. [📊 Análisis de las ventas](📊-Analisis-de-las-ventas.md).
-8. [💾 Exportación de resultados](💾-Exportacion-de-resultados.md).
-9. [📑 Gráficos con Matplotlib](📑-Graficos-con-Matplotlib.md).
-10. [📑 Gráficos con Seaborn](📑-Graficos-con-Seaborn.md).
-11. [🖥️ Primera aplicación con Streamlit](🖥️-Primera-app-con-Streamlit.md).
+1. [🛠️ Preparación del proyecto](🛠️-Preparacion-del-proyecto).
+2. [📂 Carga del archivo CSV](📂-Carga-del-archivo-CSV).
+3. [🔎 Exploración de los datos](🔎-Exploracion-de-los-datos).
+4. [🧹 Limpieza de los datos](🧹-limpieza_de_Datos).
+5. [🔍 Selección y filtrado](🔍-Seleccion-y-filtrado).
+6. [🧮 Creación de columnas](🧮-Creacion-de-columnas).
+7. [📊 Análisis de las ventas](📊-Analisis-de-las-ventas).
+8. [💾 Exportación de resultados](💾-Exportacion-de-resultados).
+9. [📑 Gráficos con Matplotlib](📑-Graficos-con-Matplotlib).
+10. [📑 Gráficos con Seaborn](📑-Graficos-con-Seaborn).
+11. [🖥️ Primera aplicación con Streamlit](🖥️-Primera-app-con-Streamlit).
 
 ---
 
