@@ -1,5 +1,3 @@
-# Preparación del proyecto 🛠️
-
 ![Preparación del proyecto: Un espacio para aprender y experimentar](assets/images/Preparacion-del-proyecto.svg)
 
 Antes de trabajar con los datos, vamos a preparar una carpeta e instalar Pandas.
@@ -39,6 +37,8 @@ En PowerShell, ejecuta:
 Cuando esté activado, aparecerá `(venv)` al principio de la línea de la terminal.
 
 Debes activarlo cada vez que abras una nueva terminal para trabajar en el proyecto.
+
+![Ilustración decorativa de tablas y datos](assets/images/Preparacion-del-proyecto-panda.png)
 
 ## 4. Instalar Pandas
 
