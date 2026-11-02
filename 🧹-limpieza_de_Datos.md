@@ -238,4 +238,4 @@ print(ventas.head().to_string(index=False))
 
 ---
 
-[🔎 ⬅️ Exploración de los datos](🔎-Exploracion-de-los-datos) | [🔍 Selección y filtrado ➡️](🔍-Seleccion-y-filtrado)
+[ ⬅️ 🔎 Exploración de los datos](🔎-Exploracion-de-los-datos) | [🔍 Selección y filtrado ➡️](🔍-Seleccion-y-filtrado)
