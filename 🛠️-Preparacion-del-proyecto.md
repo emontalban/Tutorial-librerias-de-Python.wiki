@@ -111,4 +111,4 @@ Si aparece el mensaje, ya podemos empezar a trabajar con el CSV.
 
 ---
 
-[🏠 ⬅️ Inicio](Home.md) | [📂 Carga del archivo CSV ➡️](📂-Carga-del-archivo-CSV.md)
+[🏠 ⬅️ Inicio](Home) | [📂 Carga del archivo CSV ➡️](📂-Carga-del-archivo-CSV)
