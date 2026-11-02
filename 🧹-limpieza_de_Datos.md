@@ -1,4 +1,3 @@
-# 🧹 Limpieza de los datos
 
 ![Un panda limpia una tabla de datos](assets/images/limpieza_de_datos.png)
 
