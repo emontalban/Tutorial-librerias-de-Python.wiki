@@ -2,10 +2,11 @@
 
 - [🏠 Inicio](Home)
 
-----
 ## Pandas
 
 - [🛠️ Preparación del proyecto](Preparacion-del-proyecto)
+- [📂 Carga del CSV](Carga-del-archivo-CSV)
+- [🔎 Exploración](Exploracion-de-los-datos)
 - 👤 [Carga del archivo CSV](Carga-del-archivo-CSV)
 - 💻 [Exploración de los datos](Exploracion-de-los-datos)
 - ☁️ [Crear repositorio Remoto](Repositorio-remoto)
