@@ -1,5 +1,5 @@
 
-![Exploración de los datos: Conocer la tabla antes de analizarla](assets/images/Exploracion-de-los-datos.png)
+![Exploración de los datos: Conocer la tabla antes de analizarla](assets/images/Exploracion-de-los-datos-panda.png)
 
 Antes de modificar una tabla, necesitamos conocer su estructura: cuántas filas tiene, qué columnas contiene y qué tipos de datos utiliza.
 
