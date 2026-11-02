@@ -24,8 +24,8 @@ El recorrido comienza con Pandas para comprender y transformar tablas, continúa
 
 Los capítulos siguen un orden progresivo. Lee primero las bases de Pandas y después continúa con la visualización y las aplicaciones interactivas.
 
-1. [Preparación del proyecto](Preparacion-del-proyecto).
-2. [Carga del archivo CSV](Carga-del-archivo-CSV).
+1. [ Preparación del proyecto](Preparacion-del-proyecto).
+2. [📂 Carga del archivo CSV](Carga-del-archivo-CSV).
 3. [Exploración de los datos](Exploracion-de-los-datos).
 4. [Limpieza de los datos](limpieza_de_Datos).
 5. [Selección y filtrado](Seleccion-y-filtrado).
