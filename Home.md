@@ -1,4 +1,4 @@
-# Tutorial de Pandas, Matplotlib, Seaborn y Streamlit
+# 🏠 Tutorial de Pandas, Matplotlib, Seaborn y Streamlit
 
 ![Python para explorar datos: Del archivo a tu primera aplicación](assets/images/Home.svg)
 ---
@@ -25,16 +25,16 @@ El recorrido comienza con Pandas para comprender y transformar tablas, continúa
 Los capítulos siguen un orden progresivo. Lee primero las bases de Pandas y después continúa con la visualización y las aplicaciones interactivas.
 
 1. [🛠️ Preparación del proyecto](🛠️-Preparacion-del-proyecto.md).
-2. [📂 Carga del archivo CSV](Carga-del-archivo-CSV).
-3. [🔎 Exploración](🔎-Exploracion-de-los-datos.md).
-4. [🧹 Limpieza](🧹-limpieza_de_Datos.md).
+2. [📂 Carga del archivo CSV](📂-Carga-del-archivo-CSV.md).
+3. [🔎 Exploración de los datos](🔎-Exploracion-de-los-datos.md).
+4. [🧹 Limpieza de los datos](🧹-limpieza_de_Datos.md).
 5. [🔍 Selección y filtrado](🔍-Seleccion-y-filtrado.md).
-6. [🧮 Columnas calculadas](🧮-Creacion-de-columnas.md).
-7. [📊 Análisis](📊-Analisis-de-las-ventas.md).
-8. [💾 Exportación](💾-Exportacion-de-resultados.md).
-9. [📑 Índice de gráficos](📑-Graficos-con-Matplotlib.md).
-10. [📑 Índice de gráficos](📑-Graficos-con-Seaborn.md).
-11. [Primera aplicación con Streamlit](Primera-app-con-Streamlit).
+6. [🧮 Creación de columnas](🧮-Creacion-de-columnas.md).
+7. [📊 Análisis de las ventas](📊-Analisis-de-las-ventas.md).
+8. [💾 Exportación de resultados](💾-Exportacion-de-resultados.md).
+9. [📑 Gráficos con Matplotlib](📑-Graficos-con-Matplotlib.md).
+10. [📑 Gráficos con Seaborn](📑-Graficos-con-Seaborn.md).
+11. [🖥️ Primera aplicación con Streamlit](🖥️-Primera-app-con-Streamlit.md).
 
 ---
 
@@ -63,4 +63,4 @@ Sigue el índice en orden durante la primera lectura. Los ejemplos muestran cóm
 
 En los capítulos de gráficos, empieza por los fundamentos de cada librería. Después, estudia los distintos tipos de representación, sus parámetros y los criterios para elegirlos. Los ejercicios con solución permiten repasar lo aprendido y explorar pequeñas variaciones de los ejemplos.
 
-[Preparación del proyecto ➡️](Preparacion-del-proyecto)
+[🛠️ Preparación del proyecto ➡️](🛠️-Preparacion-del-proyecto.md)

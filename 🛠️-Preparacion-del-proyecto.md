@@ -1,5 +1,6 @@
 ![Preparación del proyecto: Un espacio para aprender y experimentar](assets/images/Preparacion-del-proyecto.svg)
 
+
 Antes de trabajar con los datos, vamos a preparar una carpeta e instalar Pandas.
 
 El proyecto utiliza Pandas, Matplotlib, Seaborn y Streamlit. Cada capítulo explica la instalación de las herramientas que utiliza.
@@ -38,7 +39,12 @@ Cuando esté activado, aparecerá `(venv)` al principio de la línea de la termi
 
 Debes activarlo cada vez que abras una nueva terminal para trabajar en el proyecto.
 
+
+---
+
 ![Ilustración decorativa de tablas y datos](assets/images/Preparacion-del-proyecto-panda.png)
+
+---
 
 ## 4. Instalar Pandas
 
@@ -105,4 +111,4 @@ Si aparece el mensaje, ya podemos empezar a trabajar con el CSV.
 
 ---
 
-[⬅️ Inicio](Home) | [Carga del archivo CSV ➡️](Carga-del-archivo-CSV)
+[🏠 ⬅️ Inicio](Home.md) | [📂 Carga del archivo CSV ➡️](📂-Carga-del-archivo-CSV.md)
