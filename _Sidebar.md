@@ -1,10 +1,11 @@
-# Tutorial de Python
+# 📚 Tutorial de Librerias Python
 
-- [Inicio](Home)
+- [🏠 Inicio](Home)
 
 ----
+## Pandas
 
-- 📘 [Preparación del proyecto](Preparacion-del-proyecto)
+- [🛠️ Preparación del proyecto](Preparacion-del-proyecto)
 - 👤 [Carga del archivo CSV](Carga-del-archivo-CSV)
 - 💻 [Exploración de los datos](Exploracion-de-los-datos)
 - ☁️ [Crear repositorio Remoto](Repositorio-remoto)

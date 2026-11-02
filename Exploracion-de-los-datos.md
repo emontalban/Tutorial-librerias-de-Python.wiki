@@ -1,5 +1,7 @@
 # Exploración de los datos 🔎
 
+![Exploración de los datos: Conocer la tabla antes de analizarla](assets/images/Exploracion-de-los-datos.svg)
+
 Antes de modificar una tabla, necesitamos conocer su estructura: cuántas filas tiene, qué columnas contiene y qué tipos de datos utiliza.
 
 ## 1. Cargar los datos
@@ -55,6 +57,8 @@ Para mostrarlos como una lista de Python:
 ```python
 print(df.columns.tolist())
 ```
+
+`tolist()` convierte los nombres de las columnas en una lista de Python, una colección ordenada de valores entre corchetes.
 
 Resultado:
 
@@ -251,4 +255,4 @@ Ejecuta el código y responde:
 
 ---
 
-[⬅️ Carga del archivo CSV](Carga-del-archivo-CSV) | [Limpieza de los datos ➡️](Limpieza-de-los-datos)
+[⬅️ Carga del archivo CSV](Carga-del-archivo-CSV) | [Limpieza de los datos ➡️](limpieza_de_Datos)
