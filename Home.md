@@ -60,4 +60,4 @@ Sigue el índice en orden durante la primera lectura. Los ejemplos muestran cóm
 
 En los capítulos de gráficos, empieza por los fundamentos de cada librería. Después, estudia los distintos tipos de representación, sus parámetros y los criterios para elegirlos. Los ejercicios con solución permiten repasar lo aprendido y explorar pequeñas variaciones de los ejemplos.
 
-[🛠️ Preparación del proyecto ➡️](🛠️-Preparacion-del-proyecto.md)
+[🛠️ Preparación del proyecto ➡️](🛠️-Preparacion-del-proyecto)

@@ -256,4 +256,4 @@ Ejecuta el código y responde:
 
 ---
 
-[⬅️ Carga del archivo CSV](Carga-del-archivo-CSV) | [Limpieza de los datos ➡️](limpieza_de_Datos)
+[📂 ⬅️ Carga del archivo CSV](📂-Carga-del-archivo-CSV) | [🧹 Limpieza de los datos ➡️](🧹-limpieza_de_Datos)

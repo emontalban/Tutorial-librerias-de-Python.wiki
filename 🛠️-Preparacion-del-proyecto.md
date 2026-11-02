@@ -109,4 +109,4 @@ Si aparece el mensaje, ya podemos empezar a trabajar con el CSV.
 
 ---
 
-[🏠 ⬅️ Inicio](Home) | [📂 Carga del archivo CSV ➡️](📂-Carga-del-archivo-CSV)
+[ ⬅️ 🏠 Inicio](Home) | [📂 Carga del archivo CSV ➡️](📂-Carga-del-archivo-CSV)

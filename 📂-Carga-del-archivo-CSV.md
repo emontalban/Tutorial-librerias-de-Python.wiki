@@ -186,4 +186,4 @@ Al utilizar `tail()`, verás los índices de las últimas filas: no vuelven a em
 
 ---
 
-[⬅️ Preparación del proyecto](Preparacion-del-proyecto) | [Exploración de los datos ➡️](Exploracion-de-los-datos)
+[🛠️ ⬅️ Preparación del proyecto](🛠️-Preparacion-del-proyecto) | [🔎 Exploración de los datos ➡️](🔎-Exploracion-de-los-datos)
