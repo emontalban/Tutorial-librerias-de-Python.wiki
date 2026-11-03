@@ -1,3 +1,4 @@
+![Un panda pinta un gráfico de barras](assets/images/Graficos-con-Matplotlib-panda.png)
 
 Matplotlib es una librería de Python que transforma datos en gráficos. No elige por ti qué pregunta responder: primero decide qué quieres comparar y después elige una representación.
 
