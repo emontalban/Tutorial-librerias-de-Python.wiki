@@ -113,7 +113,7 @@ Las barras son más anchas y de color naranja. Sus alturas siguen siendo 12, 8 y
 
 ## 6. Para seguir aprendiendo
 
-- [📖 Fundamentos de Matplotlib](📖-Matplotlib-fundamentos) para repasar cómo se organizan la figura y los ejes.
+
 - [Documentación de `ax.bar()`](https://matplotlib.org/stable/api/_as_gen/matplotlib.axes.Axes.bar.html) para consultar más opciones del gráfico.
 
 
