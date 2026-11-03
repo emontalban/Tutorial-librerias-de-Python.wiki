@@ -1,7 +1,9 @@
+![Gráfico de barras con las unidades de Leche, Pan y Fruta](assets/images/Grafico-de-barras.png)
+
+---
+
 
 ## 1. Qué es y cuándo utilizarlo
-
-![Gráfico de barras con las unidades de Leche, Pan y Fruta](assets/images/Grafico-de-barras.png)
 
 Un gráfico de barras sirve para **comparar cantidades entre categorías**. En este ejemplo, cada producto tiene su propia barra y la altura indica cuántas unidades hay.
 
@@ -119,4 +121,5 @@ Las barras son más anchas y de color naranja. Sus alturas siguen siendo 12, 8 y
 
 --- 
 
-[⬅️ Anterior](📖-Matplotlib-fundamentos.md) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib.md) | [ Siguiente ➡️](📊-Matplotlib-barras-horizontales.md)
+[⬅️ Fundamentos desde cero](📖-Matplotlib-fundamentos.md) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib.md) | [Gráfico de barras horizontales ➡️](📊-Matplotlib-barras-horizontales.md)
+

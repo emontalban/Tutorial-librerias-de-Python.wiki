@@ -80,7 +80,8 @@ El código guarda esta misma imagen en `primer_grafico.png`. Guardar una figura 
 
 Cambia el segundo valor de `unidades` a 10. Ejecuta otra vez y comprueba que el punto del día 2 cambia a 10. Después cambia solo el título: los puntos deben conservarse.
 
-### Solución y resultado
+<details>
+<summary>Ver solución y cómo probarla</summary>
 
 En el código completo anterior, sustituye la lista por:
 
@@ -102,5 +103,10 @@ El punto del día 2 pasa de 7 a 10 unidades; los de los días 1 y 3 siguen en 4 
 
 Cambiar el título solo cambia el texto de la cabecera: las coordenadas de los puntos siguen siendo `(1, 4)`, `(2, 10)` y `(3, 5)`. Al ejecutar otra vez el programa, `savefig()` sobrescribe `primer_grafico.png` con el nuevo resultado.
 
+</details>
 
-[📑 Ver todas las lecciones de Matplotlib](📑-Graficos-con-Matplotlib)
+---
+
+[⬅️ 📑 Índice de gráficos](📑-Graficos-con-Matplotlib) |[📊 Gráfico de barras ➡️](📊-Matplotlib-barras)
+
+

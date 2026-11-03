@@ -85,7 +85,7 @@ Guardamos antes de `show()` para no depender de cómo se cierre la ventana. Si t
 2. Ordena `resumen` por importe antes de dibujar usando `sort_values("importe", ascending=False)`.
 3. Explica qué unidad representa el eje vertical.
 
-details>
+<details>
 <summary>Ver solución y cómo probarla</summary>
 
 Después de calcular `resumen` y antes de crear la figura, añade:

@@ -90,8 +90,12 @@ Comprueba el cambio mirando los ejes y las etiquetas, además del aspecto. Si so
 
 </details>
 
-Referencia: [documentación oficial de barh()](https://matplotlib.org/stable/api/_as_gen/matplotlib.axes.Axes.barh.html). Ejemplo comprobado con Matplotlib 3.11.2 y Seaborn 0.13.2; las opciones de Seaborn de estas lecciones se refieren a la serie 0.13.
+---
+
+Referencia: [documentación oficial de barh()](https://matplotlib.org/stable/api/_as_gen/matplotlib.axes.Axes.barh.html).
 
 ---
 
-[ ⬅️ Grafico de barras](📊-Matplotlib-barras) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) | [ Grafico de Barras Agrupadas ➡️](📊-Matplotlib-barras-agrupadas)
+[ ⬅️ 📊 Gráfico de barras](📊-Matplotlib-barras) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) | [ 📊 Gráfico de barras agrupadas ➡️](📊-Matplotlib-barras-agrupadas)
+
+
