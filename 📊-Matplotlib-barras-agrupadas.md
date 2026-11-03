@@ -143,4 +143,5 @@ Referencia: [documentación oficial](https://matplotlib.org/stable/api/_as_gen/m
 
 ---
 
-[⬅️ 📊  Anterior](📊-Matplotlib-barras-horizontales) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) | [📊 Siguiente ➡️](📊-Matplotlib-barras-apiladas)
+[⬅️ 📊  Gráfico de barras horizontales](📊-Matplotlib-barras-horizontales) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) | [📊 Gráfico de barras apiladas ➡️](📊-Matplotlib-barras-apiladas)
+

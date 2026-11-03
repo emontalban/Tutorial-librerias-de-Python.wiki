@@ -105,7 +105,7 @@ Ejecuta de nuevo el ejemplo. El resultado será:
 
 ![Solución: importe vendido por categoría, ordenado de mayor a menor y con barras naranjas](assets/graficos/Matplotlib-ventas-categorias-solucion.png)
 
-
+</details>
 ---
 
 Referencia: [figuras y ejes de Matplotlib](https://matplotlib.org/stable/users/explain/axes/index.html).
