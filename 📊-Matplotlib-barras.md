@@ -1,93 +1,122 @@
-# 📊 Gráfico de barras · Matplotlib
 
 ## 1. Qué es y cuándo utilizarlo
 
-Compara cantidades de categorías distintas. Una categoría es un nombre, como Leche o Pan; la altura de su barra representa un número.
+![Gráfico de barras con las unidades de Leche, Pan y Fruta](assets/images/Grafico-de-barras.png)
 
-Antes de empezar, lee [📖 los fundamentos de Matplotlib](📖-Matplotlib-fundamentos). Esta página es una lección independiente y su código incluye todos los datos.
+Un gráfico de barras sirve para **comparar cantidades entre categorías**. En este ejemplo, cada producto tiene su propia barra y la altura indica cuántas unidades hay.
 
-## 2. Resultado del ejemplo
+| Producto | Unidades |
+|---|---:|
+| Leche | 12 |
+| Pan | 8 |
+| Fruta | 15 |
 
-![Gráfico de barras: resultado del código de esta página](assets/graficos/Matplotlib-barras.png)
+Los datos del ejemplo están incluidos en el código. Puedes ejecutarlo directamente con Matplotlib.
 
-Fruta tiene 15 unidades, Leche 12 y Pan 8. El eje vertical comienza en cero para comparar longitudes correctamente.
+## 2. Código completo
 
-## 3. Código completo, listo para ejecutar
+Si ya tienes un entorno virtual, actívalo. Si todavía no tienes Matplotlib, abre la terminal y ejecuta este comando.
 
-Activa tu entorno virtual y ejecuta `python -m pip install pandas matplotlib` si todavía no tienes las librerías. Copia el siguiente código en `Matplotlib-barras.py`, guarda el archivo y ejecuta `python Matplotlib-barras.py` desde esa carpeta. Los comandos se escriben en la terminal; el bloque siguiente se escribe en el archivo Python.
+```bash
+python -m pip install matplotlib
+```
+
+Copia el siguiente código en un archivo llamado `Matplotlib-barras.py`.
 
 ```python
-import pandas as pd
 import matplotlib.pyplot as plt
 
+# Datos del gráfico. Cada producto se empareja con su cantidad.
 productos = ["Leche", "Pan", "Fruta"]
 unidades = [12, 8, 15]
 
+# Creamos la figura y la zona de dibujo.
 fig, ax = plt.subplots(figsize=(7, 4.5))
+
+# Dibujamos una barra por producto.
 ax.bar(productos, unidades, width=0.6, color="teal")
+
+# Añadimos el título y las etiquetas de los ejes.
+ax.set_title("Gráfico de barras")
 ax.set_xlabel("Producto")
 ax.set_ylabel("Unidades")
-ax.set_title('Gráfico de barras')
+
+# Ajustamos los márgenes, guardamos la imagen y mostramos el gráfico.
 fig.tight_layout()
 fig.savefig("Matplotlib-barras.png", dpi=140)
 plt.show()
 plt.close(fig)
 ```
 
-El archivo `Matplotlib-barras.png` se guardará en la carpeta desde la que ejecutes el comando. Si ya existe, se sobrescribirá. En un entorno sin ventana gráfica puedes consultar ese PNG.
+Guarda el archivo y ejecuta este comando en la terminal, desde la carpeta donde lo has guardado.
 
-## 4. Entender los datos desde cero
+```bash
+python Matplotlib-barras.py
+```
 
-Las líneas anteriores al dibujo crean los datos de esta lección. `=` asigna un valor a un nombre. Los corchetes `[...]` construyen listas ordenadas; las comas separan sus elementos. Los textos van entre comillas y los números se escriben sin ellas. El primer elemento de una lista se empareja con el primero de la otra, y así sucesivamente.
+El programa guarda `Matplotlib-barras.png` en esa carpeta. Si ya hay una imagen con ese nombre, la sustituye.
 
-Los datos son pequeños e inventados para que puedas comprobarlos a mano. No necesitas un archivo externo. Pandas se importa para mantener el entorno del tutorial, aunque este ejemplo utiliza directamente listas de Python.
+## 3. Resultado y cómo leerlo
 
-## 5. Método y parámetros del gráfico
+![Gráfico de barras con las unidades de Leche, Pan y Fruta](assets/graficos/Matplotlib-barras.png)
 
-| Parte de la llamada | Qué significa |
+En el eje horizontal aparecen los productos y en el vertical, las unidades. **Fruta tiene la barra más alta**, con 15 unidades. Le siguen Leche, con 12, y Pan, con 8. El eje vertical empieza en cero para que la altura de cada barra sea proporcional a su cantidad.
+
+## 4. Cómo funciona el código
+
+### Los datos
+
+`productos` y `unidades` son listas. Python las escribe entre corchetes y separa sus elementos con comas. Los nombres van entre comillas porque son texto. Las cantidades van sin comillas porque son números.
+
+Matplotlib empareja los elementos **por posición**. `Leche` va con `12`, `Pan` con `8` y `Fruta` con `15`. Al añadir un producto, añade también su cantidad en la posición correspondiente.
+
+### La figura y las barras
+
+`plt.subplots(figsize=(7, 4.5))` crea `fig`, que es la figura completa, y `ax`, que es la zona donde dibujamos el gráfico. El tamaño de la figura se indica en pulgadas, primero el ancho y después el alto.
+
+La línea que dibuja las barras es `ax.bar(productos, unidades, width=0.6, color="teal")`.
+
+| Argumento | Qué hace |
 |---|---|
-| `productos` | Lista de nombres que coloca cada barra en el eje horizontal. |
-| `unidades` | Lista de alturas, en el mismo orden y con la misma longitud. |
-| `width=0.6` | Anchura de cada barra; cambia su aspecto, no su valor. |
-| `color="teal"` | Color verde azulado; acepta también otros nombres de color. |
+| `productos` | Coloca los nombres en el eje horizontal. |
+| `unidades` | Determina la altura de cada barra. |
+| `width=0.6` | Define la anchura de las barras. |
+| `color="teal"` | Pinta las barras de verde azulado. |
 
-Un argumento con nombre se escribe `nombre=valor` dentro de una llamada. Cambiar una opción de aspecto, como color o tamaño, no cambia los datos originales.
+`set_title()` añade el título. `set_xlabel()` y `set_ylabel()` ponen nombre a los ejes.
 
+### Guardar y mostrar el gráfico
 
+`fig.tight_layout()` ajusta los márgenes para que quepan los textos. 
+`fig.savefig()` guarda la imagen con una resolución de 140 puntos por pulgada. 
+`plt.show()` muestra el gráfico.  
+`plt.close(fig)` cierra la figura cuando el programa continúa.
 
-## 6. Crear, mostrar y guardar la figura
+## 5. Practica y comprueba
 
-`import matplotlib.pyplot as plt` carga el módulo de dibujo con el alias `plt`. `plt.subplots(figsize=(7, 4.5))` crea dos objetos: `fig`, la figura completa, y `ax`, la zona de dibujo con sus ejes. `fig, ax =` guarda cada uno por separado. `figsize` recibe ancho y alto en pulgadas; la pareja entre paréntesis es una tupla.
-
-La llamada de dibujo utiliza los datos y las opciones de la tabla de parámetros. `ax.set_title()` escribe el título. Cuando aparecen, `set_xlabel()` y `set_ylabel()` describen los ejes; no cambian los datos.
-
-`fig.tight_layout()` ajusta márgenes para reducir recortes. `fig.savefig()` guarda un PNG: `dpi=140` indica puntos por pulgada. `plt.show()` muestra el gráfico y puede esperar a que cierres su ventana. `plt.close(fig)` libera los recursos de esa figura. Guardamos antes de mostrarla para conservar la imagen aunque se cierre la ventana.
-
-## 7. Diferencias y errores habituales
-
-El histograma agrupa números en intervalos; aquí cada barra corresponde a un nombre elegido.
-
-Si las dos listas tienen longitudes distintas, no se pueden emparejar categorías y alturas.
-
-## 8. Practica y comprueba
-
-Cambia la anchura a 0.9 y el color a orange. ¿Cambian las cantidades?
+Cambia la anchura de las barras a `0.9` y su color a `"orange"`. Ejecuta el programa otra vez. ¿Qué cambia en el gráfico? ¿Cuántas unidades sigue representando cada barra?
 
 <details>
-<summary>Ver solución y cómo probarla</summary>
+<summary>Ver solución</summary>
 
-Sustituye o modifica la línea correspondiente del código completo; este fragmento utiliza las variables que se crean allí. Ejecuta otra vez y compara con la imagen original.
+Sustituye la línea que empieza por `ax.bar()` por esta.
 
 ```python
 ax.bar(productos, unidades, width=0.9, color="orange")
 ```
 
-Comprueba el cambio mirando los ejes y las etiquetas, además del aspecto. Si solo has cambiado una opción visual, las cantidades representadas deben ser las mismas.
+Las barras son más anchas y de color naranja. Sus alturas siguen siendo 12, 8 y 15 porque las cantidades vienen de la lista `unidades`.
+
+![Solución: gráfico de barras naranja con anchura 0.9](assets/graficos/Matplotlib-barras-solucion.png)
 
 </details>
 
-Referencia: [documentación oficial de bar()](https://matplotlib.org/stable/api/_as_gen/matplotlib.axes.Axes.bar.html). Ejemplo comprobado con Matplotlib 3.11.2 y Seaborn 0.13.2; las opciones de Seaborn de estas lecciones se refieren a la serie 0.13.
+## 6. Para seguir aprendiendo
 
----
+- [📖 Fundamentos de Matplotlib](📖-Matplotlib-fundamentos) para repasar cómo se organizan la figura y los ejes.
+- [Documentación de `ax.bar()`](https://matplotlib.org/stable/api/_as_gen/matplotlib.axes.Axes.bar.html) para consultar más opciones del gráfico.
 
-[📖 ⬅️ Anterior](📖-Matplotlib-fundamentos.md) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib.md) | [📊 Siguiente ➡️](📊-Matplotlib-barras-horizontales.md)
+
+--- 
+
+[⬅️ Anterior](📖-Matplotlib-fundamentos.md) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib.md) | [ Siguiente ➡️](📊-Matplotlib-barras-horizontales.md)
