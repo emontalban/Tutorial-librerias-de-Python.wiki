@@ -1,26 +1,26 @@
 ![Ilustración decorativa de tablas y datos](assets/images/Graficos-con-Matplotlib-panda.png)
 
 <!-- catalogo-inicio -->
-## Lecciones independientes de Matplotlib
+## Lecciones de Matplotlib
 
-Empieza por [📖 los fundamentos desde cero](📖-Matplotlib-fundamentos.md). Cada enlace siguiente abre un Markdown distinto, con su gráfico real y su ejemplo completo.
+Empieza por [📖 los fundamentos desde cero](📖-Matplotlib-fundamentos). Cada enlace siguiente abre un Markdown distinto, con su gráfico real y su ejemplo completo.
 
 | Gráfico | Qué permite estudiar |
 |---|---|
-| [📊 Gráfico de barras](📊-Matplotlib-barras.md) | Compara cantidades de categorías distintas. Una categoría es un nombre, como Leche o Pan; la altura de su barra representa un número. |
-| [📊 Gráfico de barras horizontales](📊-Matplotlib-barras-horizontales.md) | Es una comparación por categorías con las barras extendidas de izquierda a derecha. Resulta útil para nombres largos. |
-| [📊 Gráfico de barras agrupadas](📊-Matplotlib-barras-agrupadas.md) | Coloca varias barras una al lado de otra para comparar grupos dentro de una misma categoría. |
-| [📊 Gráfico de barras apiladas](📊-Matplotlib-barras-apiladas.md) | Representa un total dividido en componentes. La segunda serie empieza donde termina la primera. |
-| [📈 Gráfico de líneas](📈-Matplotlib-lineas.md) | Une observaciones ordenadas para mostrar cómo evoluciona una cantidad. El orden de los puntos tiene significado, por ejemplo días sucesivos. |
-| [📊 Histograma](📊-Matplotlib-histograma.md) | Agrupa valores numéricos en intervalos y cuenta las observaciones de cada intervalo. Así se ve dónde se concentran los datos. |
-| [🔵 Gráfico de dispersión](🔵-Matplotlib-dispersion.md) | Cada punto representa una observación con dos valores numéricos. Permite explorar si ambos valores tienden a aumentar o disminuir juntos. |
-| [🥧 Gráfico circular o de queso](🥧-Matplotlib-circular.md) | Divide un círculo en sectores proporcionales a cantidades positivas. Cada sector es una parte del mismo total. |
-| [📊 Diagrama de caja](📊-Matplotlib-caja.md) | Resume una distribución mediante mediana, cuartiles y bigotes. La mediana divide los datos ordenados en dos mitades; los cuartiles delimitan el 25 %, 50 % y 75 %. |
-| [📊 Diagrama de violín](📊-Matplotlib-violin.md) | Representa una distribución con una silueta cuyo ancho indica densidad estimada. Densidad es concentración de valores por unidad de la escala; no es el número exacto de observaciones en un punto. |
-| [📊 Gráfico de área](📊-Matplotlib-area.md) | Rellena la zona entre una curva y una referencia. Puede destacar el tamaño de una cantidad a lo largo de una secuencia. |
-| [📊 Gráfico de área apilada](📊-Matplotlib-area-apilada.md) | Muestra cómo cambia un total y cómo se reparte entre componentes a lo largo de una secuencia. |
-| [📊 Gráfico con barras de error](📊-Matplotlib-barras-de-error.md) | Añade a cada valor una extensión que representa incertidumbre o variabilidad. Hay que definir qué significa esa extensión antes de interpretar el gráfico. |
-| [🗺️ Mapa de calor](🗺️-Matplotlib-mapa-de-calor.md) | Representa una matriz mediante colores: cada fila y columna identifican una celda y su valor determina el color. |
+| [📊 Gráfico de barras](📊-Matplotlib-barras) | Compara cantidades de categorías distintas. Una categoría es un nombre, como Leche o Pan; la altura de su barra representa un número. |
+| [📊 Gráfico de barras horizontales](📊-Matplotlib-barras-horizontales) | Es una comparación por categorías con las barras extendidas de izquierda a derecha. Resulta útil para nombres largos. |
+| [📊 Gráfico de barras agrupadas](📊-Matplotlib-barras-agrupadas) | Coloca varias barras una al lado de otra para comparar grupos dentro de una misma categoría. |
+| [📊 Gráfico de barras apiladas](📊-Matplotlib-barras-apiladas) | Representa un total dividido en componentes. La segunda serie empieza donde termina la primera. |
+| [📈 Gráfico de líneas](📈-Matplotlib-lineas) | Une observaciones ordenadas para mostrar cómo evoluciona una cantidad. El orden de los puntos tiene significado, por ejemplo días sucesivos. |
+| [📊 Histograma](📊-Matplotlib-histograma) | Agrupa valores numéricos en intervalos y cuenta las observaciones de cada intervalo. Así se ve dónde se concentran los datos. |
+| [🔵 Gráfico de dispersión](🔵-Matplotlib-dispersion) | Cada punto representa una observación con dos valores numéricos. Permite explorar si ambos valores tienden a aumentar o disminuir juntos. |
+| [🥧 Gráfico circular o de queso](🥧-Matplotlib-circular) | Divide un círculo en sectores proporcionales a cantidades positivas. Cada sector es una parte del mismo total. |
+| [📊 Diagrama de caja](📊-Matplotlib-caja) | Resume una distribución mediante mediana, cuartiles y bigotes. La mediana divide los datos ordenados en dos mitades; los cuartiles delimitan el 25 %, 50 % y 75 %. |
+| [📊 Diagrama de violín](📊-Matplotlib-violin) | Representa una distribución con una silueta cuyo ancho indica densidad estimada. Densidad es concentración de valores por unidad de la escala; no es el número exacto de observaciones en un punto. |
+| [📊 Gráfico de área](📊-Matplotlib-area) | Rellena la zona entre una curva y una referencia. Puede destacar el tamaño de una cantidad a lo largo de una secuencia. |
+| [📊 Gráfico de área apilada](📊-Matplotlib-area-apilada) | Muestra cómo cambia un total y cómo se reparte entre componentes a lo largo de una secuencia. |
+| [📊 Gráfico con barras de error](📊-Matplotlib-barras-de-error) | Añade a cada valor una extensión que representa incertidumbre o variabilidad. Hay que definir qué significa esa extensión antes de interpretar el gráfico. |
+| [🗺️ Mapa de calor](🗺️-Matplotlib-mapa-de-calor) | Representa una matriz mediante colores: cada fila y columna identifican una celda y su valor determina el color. |
 
 ---
 
@@ -89,4 +89,4 @@ Referencia: [figuras y ejes de Matplotlib](https://matplotlib.org/stable/users/e
 
 ---
 
-[⬅️ 💾 Exportación](💾-Exportacion-de-resultados.md) | [📑 Seaborn ➡️](📑-Graficos-con-Seaborn.md)
+[⬅️ 💾 Exportación](💾-Exportacion-de-resultados) | [📑 Seaborn ➡️](📑-Graficos-con-Seaborn)
