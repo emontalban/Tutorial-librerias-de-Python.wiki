@@ -89,4 +89,4 @@ Referencia: [figuras y ejes de Matplotlib](https://matplotlib.org/stable/users/e
 
 ---
 
-[⬅️ 💾 Exportación](💾-Exportacion-de-resultados) | [📑 Seaborn ➡️](📑-Graficos-con-Seaborn)
+[⬅️ 💾 Exportación](💾-Exportacion-de-resultados) | [📖 Fundamentos desde cero ➡️](📖-Matplotlib-fundamentos) 
