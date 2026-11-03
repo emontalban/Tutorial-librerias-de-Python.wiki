@@ -4,109 +4,179 @@
 
 ## 1. Qué es y cuándo utilizarlo
 
-Une observaciones ordenadas para mostrar cómo evoluciona una cantidad. El orden de los puntos tiene significado, por ejemplo días sucesivos.
+Un **gráfico de líneas** permite observar cómo cambia una cantidad a lo largo del tiempo o de otra secuencia ordenada. Cada punto representa una observación y los segmentos que los unen ayudan a identificar subidas, bajadas y tendencias.
 
-Los datos del ejemplo están incluidos en el código. Puedes ejecutarlo directamente con Matplotlib.
+En este ejemplo representamos las **unidades registradas durante cinco días**. Los datos ya están incluidos en el código: no necesitamos descargar ningún CSV.
+
+Un gráfico de líneas es especialmente útil para seguir ventas por día, temperaturas a lo largo de la semana o visitas mensuales a una web. A diferencia de un gráfico de dispersión, **el orden de los puntos sí importa**.
 
 ## 2. Código completo
 
-Si ya tienes un entorno virtual, actívalo. Si todavía no tienes Matplotlib, abre la terminal y ejecuta:
+Si trabajas con un entorno virtual, actívalo. Si todavía no tienes Matplotlib, instala la biblioteca desde la terminal:
 
 ```bash
 python -m pip install matplotlib
 ```
 
-Copia el siguiente código en un archivo llamado `Matplotlib-lineas.py`.
+Crea un archivo llamado `Matplotlib-lineas.py` y copia este código:
 
 ```python
 import matplotlib.pyplot as plt
 
-# Datos del gráfico.
+# Datos: unidades registradas durante cinco días consecutivos.
 dias = [1, 2, 3, 4, 5]
 unidades = [8, 12, 10, 16, 14]
 
-# Creamos la figura y la zona de dibujo.
-fig, ax = plt.subplots(figsize=(7, 4.5))
-# Dibujamos el gráfico y etiquetamos sus ejes.
-ax.plot(dias, unidades, marker="o", linestyle="--", color="teal", linewidth=2)
+# Creamos la figura y el área donde dibujaremos el gráfico.
+fig, ax = plt.subplots(figsize=(8, 4.8))
+
+# Dibujamos la evolución con una línea discontinua y puntos circulares.
+ax.plot(
+    dias, unidades,
+    color="#6554C0", linewidth=2.8, linestyle="--",
+    marker="o", markersize=9,
+    markerfacecolor="#FFB86B", markeredgecolor="#6554C0",
+    markeredgewidth=1.8, label="Unidades por día"
+)
+
+# Añadimos el número registrado junto a cada punto.
+for dia, cantidad in zip(dias, unidades):
+    ax.annotate(str(cantidad), (dia, cantidad),
+                xytext=(0, 11), textcoords="offset points",
+                ha="center", fontsize=10, fontweight="bold")
+
+# Personalizamos títulos, ejes y líneas de referencia.
+ax.set_title("Evolución de unidades durante cinco días", fontsize=14, pad=16)
 ax.set_xlabel("Día")
 ax.set_ylabel("Unidades")
-ax.set_title('Gráfico de líneas')
-# Ajustamos los márgenes, guardamos y mostramos el gráfico.
+ax.set_xticks(dias)
+ax.set_ylim(0, 20)
+ax.set_yticks(range(0, 21, 4))
+ax.grid(axis="y", linestyle=":", alpha=0.35)
+ax.set_axisbelow(True)
+ax.legend(loc="upper left")
+
+# Guardamos la imagen y mostramos el gráfico.
 fig.tight_layout()
-fig.savefig("Matplotlib-lineas.png", dpi=140)
+fig.savefig("Matplotlib-lineas.png", dpi=160)
 plt.show()
 plt.close(fig)
 ```
 
-Guarda el archivo y ejecuta este comando en la terminal, desde la carpeta donde lo has guardado:
+Guarda el archivo y ejecútalo desde la terminal, en la carpeta donde esté guardado:
 
 ```bash
 python Matplotlib-lineas.py
 ```
 
-El programa guarda `Matplotlib-lineas.png` en esa carpeta. Si ya hay una imagen con ese nombre, la sustituye.
+Se generará `Matplotlib-lineas.png` en esa misma carpeta. Si el archivo ya existe, se sobrescribirá.
 
 ## 3. Resultado y cómo leerlo
 
 ![Gráfico de líneas: resultado del ejemplo](assets/graficos/Matplotlib-lineas.png)
 
-El máximo observado es 16 en el día 4. Los segmentos conectan observaciones; no demuestran qué ocurrió entre ellas.
+- **Eje horizontal (X):** los días del 1 al 5.
+- **Eje vertical (Y):** las unidades registradas.
+- **Puntos:** cada círculo representa el valor exacto de un día; los números sobre ellos facilitan la lectura.
+- **Línea discontinua:** conecta las observaciones en el orden de los días.
+- **Cuadrícula horizontal:** ayuda a comparar los valores con la escala vertical.
 
-La dispersión no une los puntos: sirve para explorar relaciones sin imponer un recorrido.
+El **día 1** se registran 8 unidades y el **día 2** aumentan a 12. El día 3 bajan a 10, el **día 4** alcanzan su máximo de **16** y el día 5 terminan en 14. En conjunto, del primer al último día hay un aumento de **6 unidades**.
+
+**Importante:** la línea une medidas tomadas en días concretos; no demuestra qué ocurrió entre esas mediciones ni explica por qué cambiaron.
 
 ## 4. Cómo funciona el código
 
-### Los datos
+### 4.1. Preparar los datos
 
-`dias`, `unidades` contienen los datos de este ejemplo. Las listas se escriben entre corchetes y sus elementos se separan con comas. Los textos van entre comillas y los números sin ellas.
+```python
+dias = [1, 2, 3, 4, 5]
+unidades = [8, 12, 10, 16, 14]
+```
 
-Las listas que se representan juntas se emparejan por posición. En las listas de grupos, cada lista interior contiene las observaciones de un grupo; en una matriz, cada lista interior representa una fila.
+Las dos listas tienen **cinco elementos** y se relacionan por su posición. El primer día tiene 8 unidades, el segundo 12 y así sucesivamente. Los valores de `dias` se sitúan en el eje X y los de `unidades` en el eje Y. Para representar una evolución temporal, conviene ordenar los días y mantener sus cantidades asociadas.
 
-### La figura y el gráfico
+### 4.2. Crear la figura y dibujar la línea
 
-`import matplotlib.pyplot as plt` carga el módulo de dibujo con el nombre corto `plt`. `plt.subplots(figsize=(7, 4.5))` crea `fig`, la figura completa, y `ax`, la zona donde dibujamos. El tamaño se indica en pulgadas: primero el ancho y después el alto.
+`import matplotlib.pyplot as plt` importa la biblioteca con el nombre abreviado `plt`.
 
-| Argumento | Qué hace |
+`fig, ax = plt.subplots(figsize=(8, 4.8))` crea la figura completa (`fig`) y el área del gráfico (`ax`). El tamaño se expresa en pulgadas: 8 de ancho y 4,8 de alto.
+
+`ax.plot(dias, unidades, ...)` dibuja los puntos y los conecta. Los principales argumentos son:
+
+| Argumento | Para qué sirve |
 |---|---|
-| `dias / unidades` | Coordenadas de cada punto, emparejadas por posición. |
-| `marker="o"` | Dibuja un círculo en cada observación. |
-| `linestyle="--"` | Línea discontinua; "-" produce una continua. |
-| `linewidth=2` | Grosor de la línea en puntos. |
+| `dias, unidades` | Indican las coordenadas X e Y de cada observación. |
+| `color="#6554C0"` | Establece el color morado de la línea en formato hexadecimal. |
+| `linewidth=2.8` | Ajusta el grosor de la línea. |
+| `linestyle="--"` | Dibuja una línea discontinua; `"-"` la haría continua. |
+| `marker="o"` | Coloca un marcador circular en cada dato; `"s"` crea cuadrados. |
+| `markersize=9` | Define el tamaño de los marcadores. |
+| `markerfacecolor="#FFB86B"` | Colorea de naranja suave el interior de cada marcador. |
+| `markeredgecolor="#6554C0"` | Colorea de morado el borde de los marcadores. |
+| `markeredgewidth=1.8` | Establece el grosor de ese borde. |
+| `label="Unidades por día"` | Da nombre a la serie para mostrarlo en la leyenda. |
 
+### 4.3. Mostrar los valores encima de los puntos
 
+```python
+for dia, cantidad in zip(dias, unidades):
+    ax.annotate(str(cantidad), (dia, cantidad),
+                xytext=(0, 11), textcoords="offset points",
+                ha="center", fontsize=10, fontweight="bold")
+```
 
-`set_title()` añade el título. Cuando aparecen, `set_xlabel()` y `set_ylabel()` ponen nombre a los ejes.
+`zip(dias, unidades)` empareja los elementos de ambas listas: `(1, 8)`, `(2, 12)`, etc. El bucle `for` recorre esas parejas.
 
-Si los días están desordenados, la línea retrocede. Ordena los datos antes de representar una evolución.
+`ax.annotate()` escribe cada cantidad junto a su punto. `str(cantidad)` convierte el número en texto; `(dia, cantidad)` señala el punto; `xytext=(0, 11)` desplaza la etiqueta **11 puntos hacia arriba** cuando usamos `textcoords="offset points"`. `ha="center"` centra el texto y `fontweight="bold"` lo pone en negrita.
 
-### Guardar y mostrar el gráfico
+### 4.4. Personalizar los ejes y el aspecto
 
-`fig.tight_layout()` ajusta los márgenes para que quepan los textos. `fig.savefig()` guarda la imagen con una resolución de 140 puntos por pulgada. Guardamos antes de mostrarla para conservar el PNG al cerrar la ventana.
+| Instrucción | Qué hace |
+|---|---|
+| `ax.set_title(...)` | Añade un título al gráfico. `pad=16` separa el título del área de dibujo. |
+| `ax.set_xlabel("Día")` | Nombra el eje horizontal. |
+| `ax.set_ylabel("Unidades")` | Nombra el eje vertical. |
+| `ax.set_xticks(dias)` | Muestra los cinco días como marcas en el eje X. |
+| `ax.set_ylim(0, 20)` | Fija los límites del eje Y, dejando espacio sobre el valor máximo. |
+| `ax.set_yticks(range(0, 21, 4))` | Coloca marcas en 0, 4, 8, 12, 16 y 20. En `range`, el 21 no se incluye. |
+| `ax.grid(axis="y", linestyle=":", alpha=0.35)` | Añade líneas horizontales punteadas y discretas. |
+| `ax.set_axisbelow(True)` | Sitúa la cuadrícula detrás de la línea y los puntos. |
+| `ax.legend(loc="upper left")` | Muestra la leyenda en la esquina superior izquierda. |
 
-`plt.show()` muestra el gráfico y puede esperar hasta que cierres su ventana. `plt.close(fig)` libera los recursos de la figura cuando el programa continúa. En un entorno sin ventana gráfica, abre el PNG guardado para consultar el resultado.
+### 4.5. Guardar y mostrar el gráfico
+
+`fig.tight_layout()` ajusta los márgenes para evitar que los textos queden cortados. `fig.savefig("Matplotlib-lineas.png", dpi=160)` guarda el gráfico como imagen PNG; `dpi=160` indica la resolución de exportación en puntos por pulgada.
+
+Por último, `plt.show()` muestra el gráfico y `plt.close(fig)` cierra la figura para liberar recursos. Si tu entorno no abre una ventana gráfica, puedes consultar directamente el PNG guardado.
 
 ## 5. Practica y comprueba
 
-Cambia la línea a continua y los marcadores a cuadrados.
+**Ejercicio:** modifica el gráfico para que la línea sea **continua** y los puntos sean **cuadrados**, manteniendo los colores, las etiquetas y la cuadrícula. ¿Cambian los valores representados?
 
 <details>
 <summary>Ver solución</summary>
 
-Sustituye la llamada que dibuja el gráfico por esta línea. Conserva las demás líneas del ejemplo.
+En la llamada a `ax.plot()`, cambia únicamente estos dos argumentos:
 
 ```python
-ax.plot(dias, unidades, marker="s", linestyle="-")
+linestyle="-",  # Línea continua.
+marker="s",     # Marcadores cuadrados.
 ```
 
-Ejecuta otra vez el programa y compara el resultado con el original. Observa los ejes, las etiquetas y los valores, además del aspecto. Si solo cambia una opción visual, las cantidades representadas se mantienen.
+Los demás argumentos y el resto del código se mantienen igual. El aspecto cambia, pero **los datos siguen siendo 8, 12, 10, 16 y 14**.
+
 
 ![Solución: Gráfico de líneas](assets/graficos/Matplotlib-lineas-solucion.png)
 
 </details>
 
+---
+
 Referencia: [documentación oficial](https://matplotlib.org/stable/api/_as_gen/matplotlib.axes.Axes.plot.html).
 
 ---
 
-[📊 ⬅️ Anterior](📊-Matplotlib-barras-apiladas) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) | [📊 Siguiente ➡️](📊-Matplotlib-histograma)
+[⬅️ 📊 Gráfico de barras apilada](📊-Matplotlib-barras-apiladas) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) | [📊 Histograma ➡️](📊-Matplotlib-histograma)
+
+
