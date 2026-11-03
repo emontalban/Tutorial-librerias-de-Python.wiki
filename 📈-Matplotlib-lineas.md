@@ -1,4 +1,4 @@
-![Gráfico de líneas](assets/images/Gráfico-de-líneas.png)
+![Gráfico de líneas](assets/images/Grafico-de-lineas.png)
 
 ---
 
