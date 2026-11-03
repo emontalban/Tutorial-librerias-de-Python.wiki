@@ -84,7 +84,7 @@ Sustituye o modifica la línea correspondiente del código completo; este fragme
 ax.invert_yaxis()
 ```
 
-![Solución: Gráfico de barras agrupadas](assets/graficos/Matplotlib-barras-agrupadas-solucion.png)
+![Solución: Gráfico de barras horizontales](assets/graficos/Matplotlib-barras-horizontales-solucion.png)
 
 Comprueba el cambio mirando los ejes y las etiquetas, además del aspecto. Si solo has cambiado una opción visual, las cantidades representadas deben ser las mismas.
 

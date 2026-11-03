@@ -121,5 +121,5 @@ Las barras son más anchas y de color naranja. Sus alturas siguen siendo 12, 8 y
 
 --- 
 
-[⬅️ Fundamentos desde cero](📖-Matplotlib-fundamentos.md) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib.md) | [Gráfico de barras horizontales ➡️](📊-Matplotlib-barras-horizontales.md)
+[⬅️ Fundamentos desde cero](📖-Matplotlib-fundamentos) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) | [Gráfico de barras horizontales ➡️](📊-Matplotlib-barras-horizontales)
 
