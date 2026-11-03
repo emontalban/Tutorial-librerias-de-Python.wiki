@@ -79,11 +79,34 @@ plt.close(fig)
 
 Guardamos antes de `show()` para no depender de cómo se cierre la ventana. Si trabajas sin interfaz gráfica, abre el PNG guardado para ver el resultado.
 
-## Practica
+## Practica y comprueba
 
 1. Cambia el título y el color de las barras.
 2. Ordena `resumen` por importe antes de dibujar usando `sort_values("importe", ascending=False)`.
 3. Explica qué unidad representa el eje vertical.
+
+details>
+<summary>Ver solución y cómo probarla</summary>
+
+Después de calcular `resumen` y antes de crear la figura, añade:
+
+```python
+resumen = resumen.sort_values("importe", ascending=False)
+```
+
+En el código del ejemplo, sustituye la línea que dibuja las barras y la que escribe el título por estas:
+
+```python
+ax.bar(resumen["categoria"], resumen["importe"], color="orange")
+ax.set_title("Categorías ordenadas por importe vendido")
+```
+
+Ejecuta de nuevo el ejemplo. El resultado será:
+
+![Solución: importe vendido por categoría, ordenado de mayor a menor y con barras naranjas](assets/graficos/Matplotlib-ventas-categorias-solucion.png)
+
+
+---
 
 Referencia: [figuras y ejes de Matplotlib](https://matplotlib.org/stable/users/explain/axes/index.html).
 
