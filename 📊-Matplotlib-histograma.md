@@ -1,3 +1,5 @@
+![Ilustración decorativa de tablas y datos](assets/images/Histograma.png)
+
 ## 1. Qué es y cuándo utilizarlo
 
 Un **histograma** muestra cómo se distribuyen los datos numéricos. Divide los valores en **intervalos** (también llamados *bins*) y cuenta cuántas observaciones hay en cada uno.
@@ -149,7 +151,9 @@ Modificar los intervalos **cambia la forma de agrupar los datos**, no los import
 
 ## 5. Practica y comprueba
 
-Cambia `intervalos = [0, 4, 8, 12]` por `intervalos = [0, 6, 12]`. ¿Cuántos registros quedan en cada barra? ¿Por qué el resultado tiene ahora dos barras en lugar de tres?
+Cambia `intervalos = [0, 4, 8, 12]` por `intervalos = [0, 6, 12]`.   
+¿Cuántos registros quedan en cada barra?   
+¿Por qué el resultado tiene ahora dos barras en lugar de tres?
 
 <details>
 <summary>Ver solución</summary>
