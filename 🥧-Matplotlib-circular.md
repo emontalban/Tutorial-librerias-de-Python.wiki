@@ -109,4 +109,6 @@ Referencia: [documentación oficial de Matplotlib](https://matplotlib.org/stable
 
 ---
 
-[⬅️ 🔵 Gráfico de dispersión](🔵-Matplotlib-dispersion) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) |[📊 Diagrama de caja ➡️](📊-Matplotlib-caja)
+[⬅️ 📈 Gráfico de líneas](📈-Matplotlib-lineas) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) |[🔵 Gráfico de dispersión➡️](🔵-Matplotlib-dispersion)
+
+
