@@ -1,4 +1,4 @@
-![Gráfico con barras de error](assets/images/Barras-agrupadas.pngarras-de-error.png)
+![Gráfico con barras de error](assets/images/Barras-de-error.png)
 
 ---
 
