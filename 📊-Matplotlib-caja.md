@@ -108,4 +108,9 @@ Referencia: [documentación oficial de Matplotlib](https://matplotlib.org/stable
 
 ---
 
-[🥧 ⬅️ Anterior](🥧-Matplotlib-circular) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) | [📊 Siguiente ➡️](📊-Matplotlib-violin)
+[⬅️ Gráfico circular o de queso](🥧-Matplotlib-circular) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) | [📊 Diagrama de violín ➡️](📊-Matplotlib-violin)
+
+
+- [🥧 Gráfico circular o de queso](🥧-Matplotlib-circular)
+- [📊 Diagrama de caja](📊-Matplotlib-caja)
+- [📊 Diagrama de violín](📊-Matplotlib-violin)
