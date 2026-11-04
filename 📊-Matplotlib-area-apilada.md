@@ -101,7 +101,11 @@ Usa `ax.stackplot(dias, tarjeta, efectivo, labels=["Tarjeta", "Efectivo"], color
 
 Vuelve a ejecutar el programa después del cambio para comprobar el resultado.
 
+![Resultado del gráfico de área apilada](assets/graficos/Matplotlib-area-apilada-solucion.png)
+
 </details>
+ 
+ ---
 
 Referencia: [documentación oficial de Matplotlib](https://matplotlib.org/stable/api/_as_gen/matplotlib.axes.Axes.stackplot.html).
 
