@@ -93,9 +93,12 @@ Los dos primeros elementos forman el punto `(1, 12)`; los segundos, `(2, 10)`; y
 <details>
 <summary>Ver solución</summary>
 
-En `ax.scatter(...)`, cambia `s=125` por `s=40` y `alpha=0.85` por `alpha=0.45`. Las coordenadas permanecen iguales; solo cambia su aspecto.
+En `ax.scatter(...)`, cambia `s=125` por `s=40` y `alpha=0.85` por `alpha=0.45`.  
+ Las coordenadas permanecen iguales; solo cambia su aspecto.
 
 Vuelve a ejecutar el programa después del cambio para comprobar el resultado.
+
+![Resultado del gráfico de dispersión](assets/graficos/Matplotlib-dispersion-solucion.png)
 
 </details>
 
@@ -103,4 +106,6 @@ Referencia: [documentación oficial de Matplotlib](https://matplotlib.org/stable
 
 ---
 
-[📊 ⬅️ Anterior](📊-Matplotlib-histograma) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) | [🥧 Siguiente ➡️](🥧-Matplotlib-circular)
+[⬅️ 📊 Histograma](📊-Matplotlib-histograma) | [📑 Índice de Matplotlib](📑-Graficos-con-Matplotlib) | [🥧 Gráfico circular o de queso ➡️](🥧-Matplotlib-circular)
+
+
